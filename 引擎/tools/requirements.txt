@@ -1,0 +1,12 @@
+# 只有 tools/art/*.py 和 tools/audio/*.py 需要。有 N 卡请先按 https://pytorch.org 的说明装带 CUDA 的 torch 和 torchaudio
+numpy
+opencv-python
+scipy
+pillow
+torch
+torchaudio>=2.1,<2.9      # align.py 用到的强制对齐函数，新版里已标为弃用；在 2.8.0 上测过
+transformers
+soundfile
+onnxruntime
+# 可选：key.py 用放大模型时
+# spandrel

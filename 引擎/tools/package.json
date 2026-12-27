@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "只有 tools/ 下的工具需要这两个包；播放页本身不需要安装任何东西",
+  "engines": { "node": ">=22" },
+  "dependencies": { "fontkit": "^3.1.1", "sharp": "^0.35.6" }
+}

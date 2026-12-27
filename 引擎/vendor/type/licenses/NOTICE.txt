@@ -1,0 +1,9 @@
+vendor/type 里的 *.json 是从下列字体里取出的字形轮廓（只含用到的字）。这些字体都按 SIL Open Font License 1.1 授权，全文在本文件夹。
+The *.json files in vendor/type hold glyph outlines extracted (subset) from the fonts below, all licensed under the SIL Open Font License 1.1; the full texts are in this folder.
+
+Noto Serif JP:  mincho, minchoL
+Noto Sans JP:   sans, sansM
+Dela Gothic One: dela
+Yuji Syuku:     yuji
+
+加了别的字体，请在这里补一行，并把它的 OFL 文本放进来（tools/fonts.mjs 会自动下载）。

@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.work/
+tools/fonts-src/
+tools/local.json
+.lock/
